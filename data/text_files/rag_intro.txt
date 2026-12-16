@@ -1,0 +1,28 @@
+RAG (Retrieval-Augmented Generation) – Complete Guide for Agentic AI
+Since you've completed LangChain and LangGraph and are now learning MCP, RAG is one of the most important concepts you should understand before building production-level AI agents.
+
+Let's understand RAG from fundamentals to implementation using Python and LangChain.
+1. What is RAG?
+RAG stands for Retrieval-Augmented Generation.
+
+It is a technique that allows an LLM to retrieve relevant information from external knowledge sources before generating an answer.
+
+In simple words:
+- Retrieval: Search for relevant information from documents or databases.
+- Augmented: Add the retrieved information to the LLM's prompt.
+- Generation: LLM generates an answer using that information.
+Why do we need RAG?
+Imagine you ask ChatGPT:
+
+"Explain my company's leave policy."
+
+A normal LLM might not know your company's leave policy because that information is private.
+
+You could fine-tune an LLM, but that is often unnecessary and expensive.
+
+Instead, with RAG:
+1. Store your company's leave policy PDF in a knowledge base.
+2. User asks a question.
+3. RAG searches the PDF for relevant information.
+4. Relevant content is passed to the LLM.
+5. LLM generates an answer based on that content.

@@ -1,0 +1,23 @@
+Fine-Tuning in Agentic AI – Complete Explanation
+Fine-tuning is an important concept in AI Engineering and Agentic AI. Since you've completed LangChain and LangGraph and are learning MCP, understanding fine-tuning will help you understand how to customize LLMs for real-world AI applications.
+
+Let's understand it step by step, with practical examples.
+1. What is Fine-Tuning?
+Fine-tuning is the process of taking an already-trained Large Language Model (LLM) and training it further using a specialized dataset to improve its performance on a particular task.
+
+For example:
+
+Imagine you use GPT or Llama for a general-purpose chatbot.
+
+By default, the model can answer questions about:
+- Programming
+- Mathematics
+- Science
+- General knowledge
+But you want to build a specialized Customer Support AI Agent for an e-commerce company.
+
+You want it to:
+- Understand company-specific terminology.
+- Follow a particular response format.
+- Classify customer complaints.
+- Respond in your company's preferred tone.
