@@ -9,7 +9,7 @@ This repository demonstrates the evolution of RAG pipelines, from basic ingestio
 ### Visual Workflow
 The project architecture is organized as follows:
 
-![Traditional vs Modern RAG](Public/Rag.jpg)
+![Traditional vs Modern RAG](Public/RAG.png)
 *Figure 1: Traditional RAG vs. Vectorless RAG approaches.*
 
 ![RAG Architecture](Public/Rag%20working.jpg)
